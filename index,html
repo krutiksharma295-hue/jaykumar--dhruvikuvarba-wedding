@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaykumar & Dhruvikuvarba | Wedding Invitation</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff8ef;
+      color: #4b1722;
+      text-align: center;
+    }
+
+    .hero {
+      min-height: 100vh;
+      padding: 25px 15px 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(ellipse at top, #7e2637, #360c19 75%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "✦  ❋  ✦  ❋  ✦";
+      position: absolute;
+      top: 22px;
+      color: #f2d18a;
+      letter-spacing: 14px;
+      font-size: 19px;
+    }
+
+    .invitation {
+      width: 100%;
+      max-width: 720px;
+      padding: 45px 25px;
+      border: 2px solid #d9b56d;
+      outline: 1px solid #d9b56d;
+      outline-offset: -10px;
+      background: rgba(255, 248, 239, 0.98);
+      box-shadow: 0 0 35px #18050b;
+      position: relative;
+    }
+
+    .ganesh {
+      font-size: 22px;
+      color: #8c2035;
+      margin-bottom: 12px;
+    }
+
+    .top-text {
+      color: #a37b36;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(55px, 10vw, 88px);
+      font-weight: 400;
+      line-height: 1.25;
+      color: #8c2035;
+      margin: 18px 0 5px;
+    }
+
+    .ampersand {
+      color: #c19a50;
+      font-family: 'Playfair Display', serif;
+      font-size: 35px;
+    }
+
+    .divider {
+      color: #b18a45;
+      font-size: 24px;
+      margin: 16px 0;
+    }
+
+    .intro {
+      font-family: 'Playfair Display', serif;
+      font-size: 19px;
+      line-height: 1.8;
+      margin: 15px auto;
+      max-width: 530px;
+    }
+
+    .message {
+      font-size: 14px;
+      line-height: 2;
+      color: #67464a;
+      max-width: 530px;
+      margin: 20px auto;
+    }
+
+    .names {
+      font-family: 'Playfair Display', serif;
+      color: #9b7130;
+      font-size: 20px;
+      margin: 20px 0;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 27px;
+      margin-top: 15px;
+      background: #7e1f32;
+      color: white;
+      border: 1px solid #d6b56d;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 1px;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: #a33a4c;
+      transform: translateY(-2px);
+    }
+
+    .details {
+      padding: 65px 20px;
+      background: #fff8ef;
+    }
+
+    .section-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 48px;
+      color: #8c2035;
+      margin-bottom: 25px;
+    }
+
+    .detail-card {
+      max-width: 550px;
+      margin: 15px auto;
+      padding: 25px;
+      border: 1px solid #d7b775;
+      background: #fffdf9;
+    }
+
+    .detail-card h3 {
+      font-family: 'Playfair Display', serif;
+      color: #8c2035;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #360c19;
+      color: #f6dfb0;
+      padding: 30px 15px;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    @media (max-width: 480px) {
+      .invitation {
+        padding: 38px 18px;
+      }
+
+      .intro {
+        font-size: 17px;
+      }
+
+      .message {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+    <div class="invitation">
+
+      <div class="ganesh">🪔 श्री गणेशाय नमः 🪔</div> <div class="chamunda">🪔 जय श्री चामुंडा माता नमः 🪔</div><div class="shreenathbava">🪔 जय  श्रीनाथजी  बावा नमः 🪔</div>
+
+
+      <p class="top-text">Together with our families</p>
+
+      <div class="divider">❦</div>
+
+      <p class="intro">
+        With the blessings of the Almighty and our beloved families,
+        we joyfully invite you to celebrate our wedding.
+      </p>
+
+      <h1>Charmil</h1>
+      <div class="ampersand">&</div>
+      <h1>jaykumar</h1>
+
+      <div class="divider">✧ ❀ ✧</div>
+
+      <p class="message">
+        As we begin this beautiful journey of love, commitment,
+        and togetherness, it would be our greatest honor to have
+        your gracious presence and heartfelt blessings on this
+        auspicious occasion.
+        <br><br>
+        Your love, prayers, and good wishes will make our
+        celebration truly complete.
+      </p>
+
+      <div class="names">
+        With Love, Jaykumar & Dhruvikuvarba
+      </div>
+
+      <a href="#details" class="button">
+        VIEW WEDDING DETAILS ↓
+      </a>
+
+    </div>
+  </section>
+
+  <section class="details" id="details">
+
+    <h2 class="section-title">Wedding Celebration</h2>
+
+    <p class="message">
+      Kindly join us and bless the beginning of our new journey.
+    </p>
+
+    <div class="detail-card">
+      <h3>💍 Wedding Ceremony</h3>
+      <p>Date: To Be Announced</p>
+      <p>Time: To Be Announced</p>
+    </div>
+
+    <div class="detail-card">
+      <h3>📍 Wedding Venue</h3>
+      <p>Venue details will be updated soon.</p>
+    </div>
+
+    <div class="detail-card">
+      <h3>🌸 Your Presence Matters</h3>
+      <p>
+        We eagerly look forward to celebrating this joyful
+        occasion with you and your family.
+      </p>
+    </div>
+
+    <a
+      href="https://wa.me/?text=We%20are%20happy%20to%20celebrate%20the%20wedding%20of%20Charmil%20%26%20Diya!"
+      class="button"
+      target="_blank"
+      rel="noopener noreferrer">
+      SEND YOUR WISHES 💌
+    </a>
+
+  </section>
+
+  <footer>
+    🪔 श्री गणेशाय नमः 🪔
+    <br>
+    With warm regards and heartfelt gratitude,
+    <br>
+    <strong>Jaykumar & Dhruvikuvarba & Family</strong>
+    <br>
+    Made with love ♡
+  </footer>
+
+</body>
+</html>
